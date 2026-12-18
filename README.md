@@ -84,8 +84,8 @@ No additional dependencies or installation are required.
 
 The project is deployed using Vercel.
 
-Live URL: https://nexplay-lime.vercel.app/
-
+Live URL: [https://nexplay-lime.vercel.app/
+](https://nexplay-sbm-game.vercel.app)
 ## Developer
 
 **Shruthi Bhat**
