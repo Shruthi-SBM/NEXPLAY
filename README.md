@@ -15,7 +15,7 @@ NEXPLAY is a browser-based gaming platform that brings together arcade games, pu
 
 ## Live Demo
 
-**Website:** https://nexplay-lime.vercel.app/
+**Website:** https://nexplay-sbm-game.vercel.app
 
 ## Features
 
