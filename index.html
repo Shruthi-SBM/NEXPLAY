@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>NEXPLAY | Ultimate Gaming Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-effects">
+    <div class="glow glow-one"></div><div class="glow glow-two"></div>
+    <div id="particles"></div>
+  </div>
+
+  <section id="intro">
+    <div class="intro-rings">
+      <div class="ring ring-one"></div><div class="ring ring-two"></div><div class="ring ring-three"></div>
+      <div class="intro-logo">
+        <div class="logo-icon">N</div>
+        <h1>NEX<span>PLAY</span></h1>
+        <p>ENTER THE GAME WORLD</p>
+      </div>
+    </div>
+    <div class="loading"><div></div></div>
+    <p class="loading-text">INITIALIZING ARCADE...</p>
+  </section>
+
+  <section id="landing" class="screen hidden">
+    <nav class="navbar">
+      <div class="brand">NEX<span>PLAY</span></div>
+      <button class="theme-btn">☀️ Light Mode</button>
+    </nav>
+    <div class="landing-content">
+      <div class="landing-badge">● WELCOME TO NEXPLAY</div>
+      <h1>PLAY WITHOUT<br><span>LIMITS.</span></h1>
+      <p>30 games. One destination. Unlimited mind challenges.</p>
+      <button id="enterBtn" class="main-btn">ENTER ARCADE <span>→</span></button>
+      <div class="landing-bottom"><span>30 GAMES</span><span>100% FREE</span><span>ENDLESS FUN</span></div>
+    </div>
+    <div class="landing-decoration">N<span>•</span></div>
+  </section>
+
+  <section id="dashboard" class="screen hidden">
+    <nav class="navbar">
+      <div class="brand">NEX<span>PLAY</span></div>
+      <div class="nav-right"><span class="free-label">● FREE ARCADE</span><button class="theme-btn">☀️ Light Mode</button></div>
+    </nav>
+    <main class="dashboard">
+      <section class="welcome">
+        <div class="landing-badge">YOUR GAMING DESTINATION</div>
+        <h1>LET'S <span>PLAY.</span></h1>
+        <p>Discover games. Challenge yourself. Beat your records.</p>
+      </section>
+      <section class="stats">
+        <div><strong>30</strong><small>GAMES</small></div>
+        <div><strong>100%</strong><small>FREE</small></div>
+        <div><strong>∞</strong><small>FUN</small></div>
+      </section>
+      <section class="toolbar">
+        <input type="search" id="search" placeholder="Search games...">
+        <select id="category">
+          <option value="All">All Games</option><option value="Arcade">Arcade</option>
+          <option value="Puzzle">Puzzle</option><option value="Fun">Fun</option>
+          <option value="Memory">Memory</option><option value="Word">Word</option>
+          <option value="Quiz">Quiz</option><option value="Board">Board</option><option value="Skill">Skill</option><option value="Mind">Mind</option>
+        </select>
+      </section>
+      <div class="section-heading">
+        <div><span class="section-label">THE COLLECTION</span><h2>EXPLORE GAMES<span>.</span></h2></div>
+        <span class="game-count" id="gameCount">30 GAMES</span>
+      </div>
+      <div class="games-grid" id="gamesGrid"></div>
+    </main>
+  </section>
+
+  <section id="gameScreen" class="screen hidden">
+    <nav class="navbar"><div class="brand">NEX<span>PLAY</span></div><button class="theme-btn">☀️ Light Mode</button></nav>
+    <main class="game-container">
+      <button id="backBtn" class="back-btn" type="button">← BACK TO ALL GAMES</button>
+      <div class="game-heading"><span>NOW PLAYING</span><div class="game-line"></div></div>
+      <div id="gameContent"></div>
+    </main>
+  </section>
+
+  <footer><div class="brand">NEX<span>PLAY</span></div><p>PLAY. COMPETE. REPEAT.</p><small>© 2026 NEXPLAY ARCADE</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
