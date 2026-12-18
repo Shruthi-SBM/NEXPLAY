@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  **PLAY. COMPETE. REPEAT.**
+  PLAY. COMPETE. REPEAT.
 </p>
 
 NEXPLAY is a browser-based gaming platform that brings together arcade games, puzzles, brain teasers and cognitive challenges in one place. It provides an interactive experience with a clean interface, responsive design and multiple game categories.
